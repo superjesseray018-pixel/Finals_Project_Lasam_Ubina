@@ -1,0 +1,54 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Social Blog</title>
+    <link rel="stylesheet" href="/css/app.css">
+    <!-- Quill editor -->
+    <link href="https://cdn.quilljs.com/1.3.6/quill.snow.css" rel="stylesheet">
+    <meta name="csrf-token" content="ZPWkiI6UiUFoGxxC2uUf4lV46vEPV6RvciSjWYCF">
+</head>
+<body>
+    <nav>
+        <a href="/">Home</a> | <a href="/feed">Feed</a> | <a href="/posts">Posts</a>
+                    | <a href="http://127.0.0.1:8000/login">Login</a> | <a href="http://127.0.0.1:8000/register">Register</a>
+            </nav>
+    <main>
+        <div style="max-width:420px;margin:24px auto;background:#fff;padding:20px;border-radius:10px;box-shadow:0 6px 20px rgba(2,6,23,.08)">
+    <h2>Welcome back</h2>
+        <form method="post" action="http://127.0.0.1:8000/login">
+        <input type="hidden" name="_token" value="ZPWkiI6UiUFoGxxC2uUf4lV46vEPV6RvciSjWYCF" autocomplete="off">        <div style="margin-bottom:8px">
+            <label>Email</label>
+            <input name="email" value="" style="width:100%;padding:8px;border:1px solid #e6eef6;border-radius:6px" />
+        </div>
+        <div style="margin-bottom:12px">
+            <label>Password</label>
+            <input name="password" type="password" style="width:100%;padding:8px;border:1px solid #e6eef6;border-radius:6px" />
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center">
+            <button type="submit" class="create-btn">Login</button>
+            <a href="http://127.0.0.1:8000/password/reset">Forgot?</a>
+        </div>
+    </form>
+</div>
+    </main>
+
+    <script src="/js/app.js"></script>
+    <script src="https://cdn.quilljs.com/1.3.6/quill.js"></script>
+    
+    
+    <div id="gallery-modal" class="gallery-modal" aria-hidden="true">
+  <button class="gm-close" aria-label="Close">×</button>
+  <div class="gm-inner">
+    <button class="gm-prev" aria-label="Previous">‹</button>
+    <div class="gm-stage">
+      <img id="gm-img" src="" alt="" />
+      <div id="gm-caption" class="gm-caption"></div>
+    </div>
+    <button class="gm-next" aria-label="Next">›</button>
+  </div>
+  <div class="gm-counter" id="gm-counter"></div>
+</div>
+</body>
+</html>

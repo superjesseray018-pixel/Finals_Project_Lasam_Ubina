@@ -1,0 +1,456 @@
+﻿<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Social Blog</title>
+    <link rel="stylesheet" href="/css/app.css">
+    <!-- Quill editor -->
+    <link href="https://cdn.quilljs.com/1.3.6/quill.snow.css" rel="stylesheet">
+</head>
+<body>
+    <nav>
+        <a href="/">Home</a> | <a href="/feed">Feed</a> | <a href="/posts">Posts</a>
+                    | <a href="http://127.0.0.1:8000/login">Login</a> | <a href="http://127.0.0.1:8000/register">Register</a>
+            </nav>
+    <main>
+        <div class="container">
+    <section style="grid-column:1/-1">
+        <div class="stories">
+                            <div class="story">
+                    <img src="/storage/avatars/default.svg" alt="Mr. Julian McGlynn II">
+                    <div class="muted">Mr. Julian M...</div>
+                </div>
+                            <div class="story">
+                    <img src="/storage/avatars/default.svg" alt="Ethel Nolan">
+                    <div class="muted">Ethel Nolan</div>
+                </div>
+                            <div class="story">
+                    <img src="/storage/avatars/default.svg" alt="Pablo Bartoletti">
+                    <div class="muted">Pablo Bartol...</div>
+                </div>
+                            <div class="story">
+                    <img src="/storage/avatars/default.svg" alt="Orval Johnston">
+                    <div class="muted">Orval Johnst...</div>
+                </div>
+                            <div class="story">
+                    <img src="/storage/avatars/default.svg" alt="Mr. Louisa Gottlieb">
+                    <div class="muted">Mr. Louisa G...</div>
+                </div>
+                            <div class="story">
+                    <img src="/storage/avatars/default.svg" alt="Margaret Kris">
+                    <div class="muted">Margaret Kri...</div>
+                </div>
+                            <div class="story">
+                    <img src="/storage/avatars/default.svg" alt="Maude Waters">
+                    <div class="muted">Maude Waters</div>
+                </div>
+                            <div class="story">
+                    <img src="/storage/avatars/default.svg" alt="Dr. Blaze McLaughlin IV">
+                    <div class="muted">Dr. Blaze Mc...</div>
+                </div>
+                    </div>
+
+        <div style="height:16px"></div>
+
+        <div class="feed">
+                            <article class="post-card">
+                    <div class="post-media">
+                                                    <img src="/storage/featured_placeholder.svg" alt="placeholder">
+                                            </div>
+                    <div class="post-body">
+                        <div class="post-meta">
+                            <img src="/storage/avatars/default.svg" alt="Mr. Julian McGlynn II">
+                            <div>
+                                <div style="font-weight:600">Mr. Julian McGlynn II</div>
+                                <div class="muted">4 days ago</div>
+                            </div>
+                        </div>
+                        <div class="post-title"><a href="http://127.0.0.1:8000/posts/1">Illo qui eveniet iste voluptatem.</a></div>
+                        <div class="muted">Iusto at dignissimos vitae nulla. Quidem qui ea nisi quis odit. Nemo odit quam culpa necessitatibus itaque quisquam laud...</div>
+                    </div>
+                </article>
+                            <article class="post-card">
+                    <div class="post-media">
+                                                    <img src="/storage/featured_placeholder.svg" alt="placeholder">
+                                            </div>
+                    <div class="post-body">
+                        <div class="post-meta">
+                            <img src="/storage/avatars/default.svg" alt="Mr. Julian McGlynn II">
+                            <div>
+                                <div style="font-weight:600">Mr. Julian McGlynn II</div>
+                                <div class="muted">4 days ago</div>
+                            </div>
+                        </div>
+                        <div class="post-title"><a href="http://127.0.0.1:8000/posts/2">Quidem minima fugiat cupiditate qui culpa sunt velit.</a></div>
+                        <div class="muted">Dolores sit recusandae tempore et ipsam laudantium. Aliquid veritatis officia dolorem quasi. Nihil praesentium non unde....</div>
+                    </div>
+                </article>
+                            <article class="post-card">
+                    <div class="post-media">
+                                                    <img src="/storage/featured_placeholder.svg" alt="placeholder">
+                                            </div>
+                    <div class="post-body">
+                        <div class="post-meta">
+                            <img src="/storage/avatars/default.svg" alt="Mr. Julian McGlynn II">
+                            <div>
+                                <div style="font-weight:600">Mr. Julian McGlynn II</div>
+                                <div class="muted">4 days ago</div>
+                            </div>
+                        </div>
+                        <div class="post-title"><a href="http://127.0.0.1:8000/posts/3">Ut ad magnam iusto sed occaecati.</a></div>
+                        <div class="muted">Est labore quis suscipit aut est illo. Corrupti consequatur quibusdam beatae quibusdam corporis placeat cumque. Suscipit...</div>
+                    </div>
+                </article>
+                            <article class="post-card">
+                    <div class="post-media">
+                                                    <img src="/storage/featured_placeholder.svg" alt="placeholder">
+                                            </div>
+                    <div class="post-body">
+                        <div class="post-meta">
+                            <img src="/storage/avatars/default.svg" alt="Ethel Nolan">
+                            <div>
+                                <div style="font-weight:600">Ethel Nolan</div>
+                                <div class="muted">4 days ago</div>
+                            </div>
+                        </div>
+                        <div class="post-title"><a href="http://127.0.0.1:8000/posts/4">Velit suscipit qui culpa quas.</a></div>
+                        <div class="muted">Error dolores non natus sit quam quis. Blanditiis aliquid odit molestiae incidunt ut. Suscipit ducimus consequatur dolor...</div>
+                    </div>
+                </article>
+                            <article class="post-card">
+                    <div class="post-media">
+                                                    <img src="/storage/featured_placeholder.svg" alt="placeholder">
+                                            </div>
+                    <div class="post-body">
+                        <div class="post-meta">
+                            <img src="/storage/avatars/default.svg" alt="Ethel Nolan">
+                            <div>
+                                <div style="font-weight:600">Ethel Nolan</div>
+                                <div class="muted">4 days ago</div>
+                            </div>
+                        </div>
+                        <div class="post-title"><a href="http://127.0.0.1:8000/posts/5">Distinctio beatae autem et deserunt sit.</a></div>
+                        <div class="muted">Ab consequatur facilis vel quisquam voluptatum ea. Rem aut laboriosam facilis accusamus maxime dignissimos cum dolores....</div>
+                    </div>
+                </article>
+                            <article class="post-card">
+                    <div class="post-media">
+                                                    <img src="/storage/featured_placeholder.svg" alt="placeholder">
+                                            </div>
+                    <div class="post-body">
+                        <div class="post-meta">
+                            <img src="/storage/avatars/default.svg" alt="Ethel Nolan">
+                            <div>
+                                <div style="font-weight:600">Ethel Nolan</div>
+                                <div class="muted">4 days ago</div>
+                            </div>
+                        </div>
+                        <div class="post-title"><a href="http://127.0.0.1:8000/posts/6">Quibusdam laborum esse natus.</a></div>
+                        <div class="muted">Voluptatem iusto ea perspiciatis qui fuga. Veritatis quos eos dolores suscipit sit qui saepe. Harum et quaerat cupiditat...</div>
+                    </div>
+                </article>
+                            <article class="post-card">
+                    <div class="post-media">
+                                                    <img src="/storage/featured_placeholder.svg" alt="placeholder">
+                                            </div>
+                    <div class="post-body">
+                        <div class="post-meta">
+                            <img src="/storage/avatars/default.svg" alt="Pablo Bartoletti">
+                            <div>
+                                <div style="font-weight:600">Pablo Bartoletti</div>
+                                <div class="muted">4 days ago</div>
+                            </div>
+                        </div>
+                        <div class="post-title"><a href="http://127.0.0.1:8000/posts/7">Aut ad non nam nisi accusantium.</a></div>
+                        <div class="muted">Amet ex qui dolorum aut dolor. Corporis ipsum iusto labore omnis. Quaerat error eum dolor sunt sapiente adipisci aut pos...</div>
+                    </div>
+                </article>
+                            <article class="post-card">
+                    <div class="post-media">
+                                                    <img src="/storage/featured_placeholder.svg" alt="placeholder">
+                                            </div>
+                    <div class="post-body">
+                        <div class="post-meta">
+                            <img src="/storage/avatars/default.svg" alt="Pablo Bartoletti">
+                            <div>
+                                <div style="font-weight:600">Pablo Bartoletti</div>
+                                <div class="muted">4 days ago</div>
+                            </div>
+                        </div>
+                        <div class="post-title"><a href="http://127.0.0.1:8000/posts/8">Sunt officiis est recusandae.</a></div>
+                        <div class="muted">Debitis accusamus iure quo quam eos qui. In ullam qui qui. Voluptatem voluptatem laboriosam quis harum vero similique. I...</div>
+                    </div>
+                </article>
+                            <article class="post-card">
+                    <div class="post-media">
+                                                    <img src="/storage/featured_placeholder.svg" alt="placeholder">
+                                            </div>
+                    <div class="post-body">
+                        <div class="post-meta">
+                            <img src="/storage/avatars/default.svg" alt="Orval Johnston">
+                            <div>
+                                <div style="font-weight:600">Orval Johnston</div>
+                                <div class="muted">4 days ago</div>
+                            </div>
+                        </div>
+                        <div class="post-title"><a href="http://127.0.0.1:8000/posts/9">Tempore voluptatem quaerat voluptate est neque quo.</a></div>
+                        <div class="muted">Est rerum aperiam maiores et. Dolores voluptatum voluptas voluptas quasi amet fugiat excepturi. Ipsum amet itaque simili...</div>
+                    </div>
+                </article>
+                            <article class="post-card">
+                    <div class="post-media">
+                                                    <img src="/storage/featured_placeholder.svg" alt="placeholder">
+                                            </div>
+                    <div class="post-body">
+                        <div class="post-meta">
+                            <img src="/storage/avatars/default.svg" alt="Orval Johnston">
+                            <div>
+                                <div style="font-weight:600">Orval Johnston</div>
+                                <div class="muted">4 days ago</div>
+                            </div>
+                        </div>
+                        <div class="post-title"><a href="http://127.0.0.1:8000/posts/10">Temporibus consequuntur non impedit expedita natus est aliquid repellat.</a></div>
+                        <div class="muted">Debitis aliquam ullam esse at rem itaque pariatur. Sit quae reprehenderit reiciendis maiores. Repellendus dolore assumen...</div>
+                    </div>
+                </article>
+                            <article class="post-card">
+                    <div class="post-media">
+                                                    <img src="/storage/featured_placeholder.svg" alt="placeholder">
+                                            </div>
+                    <div class="post-body">
+                        <div class="post-meta">
+                            <img src="/storage/avatars/default.svg" alt="Mr. Louisa Gottlieb">
+                            <div>
+                                <div style="font-weight:600">Mr. Louisa Gottlieb</div>
+                                <div class="muted">4 days ago</div>
+                            </div>
+                        </div>
+                        <div class="post-title"><a href="http://127.0.0.1:8000/posts/11">Veritatis molestias commodi consequatur ab.</a></div>
+                        <div class="muted">Dolor totam quas eius nam vitae quidem quis. Qui maiores commodi eveniet quasi. Voluptatem beatae voluptatem mollitia un...</div>
+                    </div>
+                </article>
+                            <article class="post-card">
+                    <div class="post-media">
+                                                    <img src="/storage/featured_placeholder.svg" alt="placeholder">
+                                            </div>
+                    <div class="post-body">
+                        <div class="post-meta">
+                            <img src="/storage/avatars/default.svg" alt="Mr. Louisa Gottlieb">
+                            <div>
+                                <div style="font-weight:600">Mr. Louisa Gottlieb</div>
+                                <div class="muted">4 days ago</div>
+                            </div>
+                        </div>
+                        <div class="post-title"><a href="http://127.0.0.1:8000/posts/12">Eaque eius tempora id laboriosam optio dolorum omnis.</a></div>
+                        <div class="muted">Minus laboriosam sit aut ut non consequatur. Rerum ipsam vitae consequuntur dolorem et. Nihil et quis doloremque dolorem...</div>
+                    </div>
+                </article>
+                            <article class="post-card">
+                    <div class="post-media">
+                                                    <img src="/storage/featured_placeholder.svg" alt="placeholder">
+                                            </div>
+                    <div class="post-body">
+                        <div class="post-meta">
+                            <img src="/storage/avatars/default.svg" alt="Mr. Louisa Gottlieb">
+                            <div>
+                                <div style="font-weight:600">Mr. Louisa Gottlieb</div>
+                                <div class="muted">4 days ago</div>
+                            </div>
+                        </div>
+                        <div class="post-title"><a href="http://127.0.0.1:8000/posts/13">Et dolores voluptas aliquam dolorem.</a></div>
+                        <div class="muted">Iste repudiandae est exercitationem animi velit deserunt at possimus. Expedita corporis aut pariatur eos qui.
+
+Sit ut se...</div>
+                    </div>
+                </article>
+                            <article class="post-card">
+                    <div class="post-media">
+                                                    <img src="/storage/featured_placeholder.svg" alt="placeholder">
+                                            </div>
+                    <div class="post-body">
+                        <div class="post-meta">
+                            <img src="/storage/avatars/default.svg" alt="Mr. Louisa Gottlieb">
+                            <div>
+                                <div style="font-weight:600">Mr. Louisa Gottlieb</div>
+                                <div class="muted">4 days ago</div>
+                            </div>
+                        </div>
+                        <div class="post-title"><a href="http://127.0.0.1:8000/posts/14">Occaecati consequuntur laudantium ut ipsum eligendi.</a></div>
+                        <div class="muted">Qui repudiandae minima ut inventore laudantium explicabo. Quia sed dolore ab consequatur. Quis aspernatur alias ipsam ne...</div>
+                    </div>
+                </article>
+                            <article class="post-card">
+                    <div class="post-media">
+                                                    <img src="/storage/featured_placeholder.svg" alt="placeholder">
+                                            </div>
+                    <div class="post-body">
+                        <div class="post-meta">
+                            <img src="/storage/avatars/default.svg" alt="Mr. Louisa Gottlieb">
+                            <div>
+                                <div style="font-weight:600">Mr. Louisa Gottlieb</div>
+                                <div class="muted">4 days ago</div>
+                            </div>
+                        </div>
+                        <div class="post-title"><a href="http://127.0.0.1:8000/posts/15">Qui voluptatem enim consequatur maxime ea amet.</a></div>
+                        <div class="muted">Ipsa suscipit odit quia voluptatem nulla dolores ut. Ut quaerat assumenda laborum qui. Aut mollitia voluptatem eveniet v...</div>
+                    </div>
+                </article>
+                            <article class="post-card">
+                    <div class="post-media">
+                                                    <img src="/storage/featured_placeholder.svg" alt="placeholder">
+                                            </div>
+                    <div class="post-body">
+                        <div class="post-meta">
+                            <img src="/storage/avatars/default.svg" alt="Margaret Kris">
+                            <div>
+                                <div style="font-weight:600">Margaret Kris</div>
+                                <div class="muted">4 days ago</div>
+                            </div>
+                        </div>
+                        <div class="post-title"><a href="http://127.0.0.1:8000/posts/16">A sed at quos.</a></div>
+                        <div class="muted">Voluptatem amet accusantium rerum aliquam suscipit. Ut ullam ut ea dolores tempora. Quam iste recusandae voluptatem ut....</div>
+                    </div>
+                </article>
+                            <article class="post-card">
+                    <div class="post-media">
+                                                    <img src="/storage/featured_placeholder.svg" alt="placeholder">
+                                            </div>
+                    <div class="post-body">
+                        <div class="post-meta">
+                            <img src="/storage/avatars/default.svg" alt="Margaret Kris">
+                            <div>
+                                <div style="font-weight:600">Margaret Kris</div>
+                                <div class="muted">4 days ago</div>
+                            </div>
+                        </div>
+                        <div class="post-title"><a href="http://127.0.0.1:8000/posts/17">Molestiae eaque occaecati velit tempora tempora tempora sint.</a></div>
+                        <div class="muted">Totam neque rem saepe vero. Provident laborum nostrum sint. Delectus velit deserunt nam. Eius voluptatem dignissimos nob...</div>
+                    </div>
+                </article>
+                            <article class="post-card">
+                    <div class="post-media">
+                                                    <img src="/storage/featured_placeholder.svg" alt="placeholder">
+                                            </div>
+                    <div class="post-body">
+                        <div class="post-meta">
+                            <img src="/storage/avatars/default.svg" alt="Margaret Kris">
+                            <div>
+                                <div style="font-weight:600">Margaret Kris</div>
+                                <div class="muted">4 days ago</div>
+                            </div>
+                        </div>
+                        <div class="post-title"><a href="http://127.0.0.1:8000/posts/18">Nobis assumenda voluptatem laborum repudiandae quos.</a></div>
+                        <div class="muted">Qui qui veniam qui aut laborum tempora. Amet sequi corrupti harum. Cupiditate fuga suscipit iure modi perspiciatis.
+
+Ape...</div>
+                    </div>
+                </article>
+                            <article class="post-card">
+                    <div class="post-media">
+                                                    <img src="/storage/featured_placeholder.svg" alt="placeholder">
+                                            </div>
+                    <div class="post-body">
+                        <div class="post-meta">
+                            <img src="/storage/avatars/default.svg" alt="Margaret Kris">
+                            <div>
+                                <div style="font-weight:600">Margaret Kris</div>
+                                <div class="muted">4 days ago</div>
+                            </div>
+                        </div>
+                        <div class="post-title"><a href="http://127.0.0.1:8000/posts/19">Illo error tempora suscipit laborum rerum quia repudiandae necessitatibus.</a></div>
+                        <div class="muted">Adipisci qui aspernatur et quis modi. Ut asperiores ut et.
+
+Asperiores temporibus omnis iusto dolores possimus veniam. I...</div>
+                    </div>
+                </article>
+                            <article class="post-card">
+                    <div class="post-media">
+                                                    <img src="/storage/featured_placeholder.svg" alt="placeholder">
+                                            </div>
+                    <div class="post-body">
+                        <div class="post-meta">
+                            <img src="/storage/avatars/default.svg" alt="Margaret Kris">
+                            <div>
+                                <div style="font-weight:600">Margaret Kris</div>
+                                <div class="muted">4 days ago</div>
+                            </div>
+                        </div>
+                        <div class="post-title"><a href="http://127.0.0.1:8000/posts/20">Consequatur quis aliquam quae debitis aut nostrum dignissimos.</a></div>
+                        <div class="muted">Sit voluptates saepe dignissimos odio est consequuntur. Nihil ratione fuga et ducimus eligendi id. Minus aut sit volupta...</div>
+                    </div>
+                </article>
+                    </div>
+
+        <div style="margin-top:18px"><nav role="navigation" aria-label="Pagination Navigation">
+
+        <div class="flex gap-2 items-center justify-between sm:hidden">
+
+                            <span class="inline-flex items-center px-4 py-2 text-sm font-medium text-gray-600 bg-white border border-gray-300 cursor-not-allowed leading-5 rounded-md dark:text-gray-300 dark:bg-gray-700 dark:border-gray-600">
+                    &laquo; Previous
+                </span>
+            
+                            <a href="http://127.0.0.1:8000/feed?page=2" rel="next" class="inline-flex items-center px-4 py-2 text-sm font-medium text-gray-800 bg-white border border-gray-300 leading-5 rounded-md hover:text-gray-700 focus:outline-none focus:ring ring-gray-300 focus:border-blue-300 active:bg-gray-100 active:text-gray-800 transition ease-in-out duration-150 dark:bg-gray-800 dark:border-gray-600 dark:text-gray-200 dark:focus:border-blue-700 dark:active:bg-gray-700 dark:active:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-900 dark:hover:text-gray-200">
+                    Next &raquo;
+                </a>
+            
+        </div>
+
+        <div class="hidden sm:flex-1 sm:flex sm:gap-2 sm:items-center sm:justify-between">
+
+            <div>
+                <p class="text-sm text-gray-700 leading-5 dark:text-gray-600">
+                    Showing
+                                            <span class="font-medium">1</span>
+                        to
+                        <span class="font-medium">20</span>
+                                        of
+                    <span class="font-medium">33</span>
+                    results
+                </p>
+            </div>
+
+            <div>
+                <span class="inline-flex rtl:flex-row-reverse shadow-sm rounded-md">
+
+                    
+                                            <span aria-disabled="true" aria-label="&amp;laquo; Previous">
+                            <span class="inline-flex items-center px-2 py-2 text-sm font-medium text-gray-500 bg-white border border-gray-300 cursor-not-allowed rounded-l-md leading-5 dark:bg-gray-700 dark:border-gray-600 dark:text-gray-400" aria-hidden="true">
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M12.707 5.293a1 1 0 010 1.414L9.414 10l3.293 3.293a1 1 0 01-1.414 1.414l-4-4a1 1 0 010-1.414l4-4a1 1 0 011.414 0z" clip-rule="evenodd" />
+                                </svg>
+                            </span>
+                        </span>
+                    
+                    
+                                            
+                        
+                        
+                                                                                                                        <span aria-current="page">
+                                        <span class="inline-flex items-center px-4 py-2 -ml-px text-sm font-medium text-gray-700 bg-gray-200 border border-gray-300 cursor-default leading-5 dark:bg-gray-700 dark:border-gray-600 dark:text-gray-300">1</span>
+                                    </span>
+                                                                                                                                <a href="http://127.0.0.1:8000/feed?page=2" class="inline-flex items-center px-4 py-2 -ml-px text-sm font-medium text-gray-700 bg-white border border-gray-300 leading-5 hover:text-gray-700 focus:outline-none focus:ring ring-gray-300 focus:border-blue-300 active:bg-gray-100 active:text-gray-700 transition ease-in-out duration-150 dark:bg-gray-800 dark:border-gray-600 dark:text-gray-300 dark:hover:text-gray-300 dark:active:bg-gray-700 dark:focus:border-blue-800 hover:bg-gray-100 dark:hover:bg-gray-900" aria-label="Go to page 2">
+                                        2
+                                    </a>
+                                                                                                        
+                    
+                                            <a href="http://127.0.0.1:8000/feed?page=2" rel="next" class="inline-flex items-center px-2 py-2 -ml-px text-sm font-medium text-gray-500 bg-white border border-gray-300 rounded-r-md leading-5 hover:text-gray-400 focus:outline-none focus:ring ring-gray-300 focus:border-blue-300 active:bg-gray-100 active:text-gray-500 transition ease-in-out duration-150 dark:bg-gray-800 dark:border-gray-600 dark:active:bg-gray-700 dark:focus:border-blue-800 dark:text-gray-300 dark:hover:bg-gray-900 dark:hover:text-gray-300" aria-label="Next &amp;raquo;">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clip-rule="evenodd" />
+                            </svg>
+                        </a>
+                                    </span>
+            </div>
+        </div>
+    </nav>
+</div>
+    </section>
+</div>
+
+    </main>
+
+    <script src="/js/app.js"></script>
+    <script src="https://cdn.quilljs.com/1.3.6/quill.js"></script>
+    </body>
+</html>
+
